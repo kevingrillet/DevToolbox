@@ -134,6 +134,15 @@ export const TOOLS: ToolMeta[] = [
     tags: ['csv', 'table', 'sort', 'sheet'],
     load: () => import('./tools/csv-viewer'),
   },
+  {
+    id: 'keep-awake',
+    path: '/keep-awake',
+    icon: '☕',
+    titleKey: 'tools.keepAwake.title',
+    descriptionKey: 'tools.keepAwake.description',
+    tags: ['wake lock', 'screen', 'caffeine', 'anti-veille'],
+    load: () => import('./tools/keep-awake'),
+  },
 ];
 
 /** Retrouve un outil par sa route (`/json-linter`). */

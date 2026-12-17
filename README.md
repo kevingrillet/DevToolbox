@@ -130,6 +130,7 @@ Tous client-side, accessibles depuis l'accueil et en deep-link (`#/<route>`) :
 | Éditeur Prism        | `#/syntax-editor`       | Coloration en direct, numéros de ligne, thèmes Prism et palette personnalisable.                         |
 | Linter de code       | `#/code-linter`         | JS/TS, C#, CSS, HTML, JSON, Markdown, Python, YAML. Règles heuristiques et reformatage selon le langage. |
 | Visualiseur CSV      | `#/csv-viewer`          | Parser maison (guillemets/échappements), table **triable** par colonne, export CSV.                      |
+| Keep Awake           | `#/keep-awake`          | Maintien en éveil avec minuteur tant que la page reste visible.                                          |
 | Générateur de QR     | `#/qr-generator`        | Texte/URL/WiFi/vCard/géo…, personnalisation (couleurs, forme, logo), export PNG/SVG.                     |
 
 > Le linter de code est volontairement **léger et pédagogique** (heuristiques

@@ -353,6 +353,22 @@ export interface Messages {
       /** Explication invitant à réduire la taille de l'entrée. */
       tooLargeHint: string;
     };
+    keepAwake: {
+      title: string;
+      description: string;
+      duration: string;
+      unlimited: string;
+      start: string;
+      stop: string;
+      idle: string;
+      pending: string;
+      active: string;
+      paused: string;
+      failed: string;
+      finished: string;
+      unsupported: string;
+      hint: string;
+    };
     qr: {
       title: string;
       description: string;
@@ -784,6 +800,23 @@ const fr: Messages = {
       tooLarge: 'Entrée trop volumineuse',
       tooLargeHint:
         'Ce CSV dépasse la taille maximale traitée par l’outil. Réduisez-le pour l’afficher en table.',
+    },
+    keepAwake: {
+      title: 'Keep Awake',
+      description: 'Garde l’écran allumé tant que cet onglet reste visible.',
+      duration: 'Durée',
+      unlimited: 'Sans limite',
+      start: 'Démarrer',
+      stop: 'Arrêter',
+      idle: 'Prêt à démarrer',
+      pending: 'Activation en cours…',
+      active: 'Maintien en éveil actif',
+      paused: 'En pause',
+      failed:
+        'Maintien en éveil refusé ou interrompu. Réessayez ou vérifiez les réglages d’économie d’énergie.',
+      finished: 'Durée écoulée',
+      unsupported: 'API indisponible. Utilisez un navigateur compatible en HTTPS ou sur localhost.',
+      hint: 'Si vous masquez cet onglet, le minuteur continue. Au retour, le maintien en éveil reprend si la durée le permet. Quitter cet outil arrête la session.',
     },
     qr: {
       title: 'Générateur de QR code',
@@ -1286,6 +1319,22 @@ const en: Messages = {
       tooLarge: 'Input too large',
       tooLargeHint:
         'This CSV exceeds the maximum size the tool processes. Reduce it to display it as a table.',
+    },
+    keepAwake: {
+      title: 'Keep Awake',
+      description: 'Keep your screen on while this tab is visible.',
+      duration: 'Duration',
+      unlimited: 'Unlimited',
+      start: 'Start',
+      stop: 'Stop',
+      idle: 'Ready to start',
+      pending: 'Starting…',
+      active: 'Screen wake lock active',
+      paused: 'Paused',
+      failed: 'Wake lock denied or interrupted. Try again or check your power saving settings.',
+      finished: 'Time is up',
+      unsupported: 'Wake lock unavailable. Use a compatible browser over HTTPS or localhost.',
+      hint: 'When you hide this tab, the timer keeps running. The wake lock resumes on return if time remains. Leaving this tool ends the session.',
     },
     qr: {
       title: 'QR code generator',
