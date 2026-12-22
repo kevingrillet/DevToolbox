@@ -3,6 +3,11 @@ updates:
   # Dépendances npm (React, Vite, outillage…)
   - package-ecosystem: 'npm'
     directory: '/'
+    groups:
+      storybook:
+        patterns: ['storybook', '@storybook/*', 'eslint-plugin-storybook']
+      vitest:
+        patterns: ['vitest', '@vitest/*']
     schedule:
       interval: 'weekly'
   # Actions GitHub utilisées par les workflows
